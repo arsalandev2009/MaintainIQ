@@ -1,8 +1,8 @@
 import React from "react";
 // import QRCode from "react-qr-code";
-
+import './App.css'
 import {BrowserRouter,Routes,Route } from "react-router-dom";
-import { Home } from "./screens/screen";
+import { Home, NotFound, ReportIssue } from "./screens/screen";
 
 function App(){
   return(
@@ -11,6 +11,8 @@ function App(){
 <BrowserRouter>
 <Routes>
 <Route path='/' element={<Home/>}/>
+<Route path='/reportissue' element={<ReportIssue/>}/>
+<Route path='*' element={<NotFound/>}/>
 
 </Routes>
 </BrowserRouter>

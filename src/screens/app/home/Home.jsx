@@ -1,118 +1,187 @@
-import { Link } from "react-router-dom";
 import React from "react";
+import { Footer, Header } from "../../../component/component";
+import QRCode from "react-qr-code";
+
+
 function Home() {
   return (
     <>
-      {/* Hero Section */}
-      <div className="container py-5">
-        <div className="text-center">
+      <Header />
 
-          <h1 className="fw-bold display-4 text-primary">
-            MaintainIQ
-          </h1>
+      {/* Hero */}
+{/* Hero */}
+<section className="container py-5">
+  <div className="row align-items-center g-4">
 
-          <h4 className="mt-3">
-            AI-Powered QR Maintenance & Asset History Platform
-          </h4>
+    {/* Left */}
+    <div className="col-lg-6 text-center text-lg-start">
 
-          <p className="text-muted mt-3 col-md-8 mx-auto">
-            Manage assets, report issues through QR codes, track maintenance,
-            and keep complete service history in one place.
-          </p>
+      <span className="badge bg-primary mb-3 fs-6">
+        Smart Asset Management
+      </span>
 
-          <div className="mt-4">
-            <Link to="/login?role=admin" className="btn btn-primary me-3 px-4">
-              Admin Login
-            </Link>
+      <h1 className="fw-bold display-5">
+        AI-Powered QR Maintenance System
+      </h1>
 
-            <Link
-              to="/login?role=technician"
-              className="btn btn-outline-dark px-4"
-            >
-              Technician Login
-            </Link>
-          </div>
-        </div>
+      <p className="lead text-muted mt-3">
+        MaintainIQ helps organizations manage assets using QR codes,
+        report issues instantly, assign technicians, and keep a complete
+        maintenance history in one secure platform.
+      </p>
+
+      <div className="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2 mt-4">
+
+        <span className="badge bg-light text-dark p-3">
+          📱 QR Enabled
+        </span>
+
+        <span className="badge bg-light text-dark p-3">
+          🤖 AI Assisted
+        </span>
+
+        <span className="badge bg-light text-dark p-3">
+          🛠️ Easy Tracking
+        </span>
+
       </div>
+
+    </div>
+
+    {/* Right */}
+    <div className="col-lg-6 text-center">
+
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/942/942748.png"
+        alt="Maintenance"
+        className="img-fluid"
+        style={{
+          maxWidth: "320px",
+          width: "100%",
+          height: "auto",
+        }}
+      />
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
 
       {/* Features */}
-      <div className="container py-5">
-        <div className="row g-4">
 
-          <div className="col-md-3">
-            <div className="card h-100 shadow-sm">
-              <div className="card-body text-center">
-                <h2>📱</h2>
-                <h5>QR Assets</h5>
-                <p className="text-muted">
-                  Every asset has its own unique QR code.
-                </p>
-              </div>
-            </div>
-          </div>
+      <section className="container py-5">
 
-          <div className="col-md-3">
-            <div className="card h-100 shadow-sm">
-              <div className="card-body text-center">
-                <h2>🤖</h2>
-                <h5>AI Issue Triage</h5>
-                <p className="text-muted">
-                  AI helps identify and organize maintenance issues.
-                </p>
-              </div>
-            </div>
-          </div>
+        <div className="text-center mb-5">
+          <h2 className="fw-bold">Why MaintainIQ?</h2>
 
-          <div className="col-md-3">
-            <div className="card h-100 shadow-sm">
-              <div className="card-body text-center">
-                <h2>🛠️</h2>
-                <h5>Maintenance</h5>
-                <p className="text-muted">
-                  Technicians can inspect and resolve issues easily.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-md-3">
-            <div className="card h-100 shadow-sm">
-              <div className="card-body text-center">
-                <h2>📊</h2>
-                <h5>Asset History</h5>
-                <p className="text-muted">
-                  View complete maintenance records anytime.
-                </p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      {/* About */}
-      <div className="container py-5">
-        <div className="text-center">
-          <h2>About MaintainIQ</h2>
-
-          <p className="text-muted mt-3 col-md-8 mx-auto">
-            MaintainIQ is a smart maintenance management platform that allows
-            organizations to manage assets, receive issue reports using QR
-            codes, assign technicians, and maintain a complete repair history.
+          <p className="text-muted">
+            Everything required to manage assets efficiently.
           </p>
         </div>
-      </div>
 
-      {/* Footer */}
-      <footer className="bg-dark text-white text-center py-3 mt-5">
-        <p className="mb-1">
-          <strong>MaintainIQ</strong>
-        </p>
+        <div className="row g-4">
 
-        <small>
-          Scan • Report • Diagnose • Maintain
-        </small>
-      </footer>
+          <div className="col-md-6 col-lg-3">
+            <div className="card shadow-sm border-0 h-100">
+              <div className="card-body text-center p-4">
+                <h1>📱</h1>
+                <h5>QR Assets</h5>
+                <p className="text-muted">
+                  Every asset has its own QR code for instant reporting.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-md-6 col-lg-3">
+            <div className="card shadow-sm border-0 h-100">
+              <div className="card-body text-center p-4">
+                <h1>🤖</h1>
+                <h5>AI Issue Triage</h5>
+                <p className="text-muted">
+                  AI assists in identifying and organizing maintenance issues.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-md-6 col-lg-3">
+            <div className="card shadow-sm border-0 h-100">
+              <div className="card-body text-center p-4">
+                <h1>🛠️</h1>
+                <h5>Maintenance</h5>
+                <p className="text-muted">
+                  Assign technicians and track every repair easily.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-md-6 col-lg-3">
+            <div className="card shadow-sm border-0 h-100">
+              <div className="card-body text-center p-4">
+                <h1>📊</h1>
+                <h5>History</h5>
+                <p className="text-muted">
+                  Access complete maintenance records anytime.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </section>
+
+
+
+
+      {/* About */}
+
+      <section className="container py-5">
+
+        <div className="row justify-content-center">
+
+          <div className="col-lg-8 text-center">
+
+            <h2 className="fw-bold mb-4">
+              About MaintainIQ
+            </h2>
+
+            <p className="text-muted fs-5">
+              MaintainIQ is an intelligent maintenance management platform
+              designed for organizations to monitor assets, receive QR-based
+              issue reports, assign technicians, and maintain detailed repair
+              records. It simplifies maintenance workflows and improves asset
+              reliability.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+
+<section className="d-flex flex-column mt-3 align-items-center text-center">
+  <h2 className="fw-bold mb-3">
+    Scan to Report
+  </h2>
+
+  <p className="text-muted fs-5">
+    Scan this QR code to instantly report an issue with the asset. <br />
+    Your complaint will be sent directly to our maintenance team for review.
+  </p>
+
+  <QRCode value="https://as-miq.vercel.app/reportissue" />
+</section>
+
+      <Footer/>
     </>
   );
 }
