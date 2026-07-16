@@ -1,9 +1,13 @@
 import React from "react";
 import { Footer, Header } from "../../../component/component";
 import QRCode from "react-qr-code";
+import { useNavigate } from "react-router-dom";
 
 
 function Home() {
+
+  const navigate=useNavigate()
+
   return (
     <>
       <Header />
@@ -178,7 +182,7 @@ function Home() {
     Your complaint will be sent directly to our maintenance team for review.
   </p>
 
-  <QRCode value="https://as-miq.vercel.app/reportissue" />
+  <QRCode value="https://as-miq.vercel.app/reportissue" onClick={()=>{navigate('/reportissue')}}/>
 </section>
 
       <Footer/>
