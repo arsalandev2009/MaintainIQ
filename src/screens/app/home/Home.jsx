@@ -61,7 +61,7 @@ function Home() {
         className="img-fluid"
         style={{
           maxWidth: "320px",
-          width: "100%",
+          width: "80%",
           height: "auto",
         }}
       />
@@ -172,13 +172,13 @@ function Home() {
 
 
 
-<section className="d-flex flex-column mt-3 align-items-center text-center">
+<section className="container d-flex flex-column mt-3 align-items-center text-center">
   <h2 className="fw-bold mb-3">
     Scan to Report
   </h2>
 
   <p className="text-muted fs-5">
-    Scan this QR code to instantly report an issue with the asset. <br />
+    Scan this QR code to instantly report an issue with the asset. 
     Your complaint will be sent directly to our maintenance team for review.
   </p>
 

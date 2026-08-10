@@ -2,7 +2,7 @@ import React from "react";
 // import QRCode from "react-qr-code";
 import './App.css'
 import {BrowserRouter,Routes,Route } from "react-router-dom";
-import { Home, NotFound, ReportIssue } from "./screens/screen";
+import { Home, Login, NotFound, ReportIssue, Signup } from "./screens/screen";
 
 function App(){
   return(
@@ -12,6 +12,8 @@ function App(){
 <Routes>
 <Route path='/' element={<Home/>}/>
 <Route path='/reportissue' element={<ReportIssue/>}/>
+<Route path='/login' element={<Login/>}/>
+<Route path='/signup' element={<Signup/>}/>
 <Route path='*' element={<NotFound/>}/>
 
 </Routes>
